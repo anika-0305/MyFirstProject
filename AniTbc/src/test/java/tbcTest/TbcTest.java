@@ -41,6 +41,8 @@ public class TbcTest extends baseTests.BaseTest {
                 .enterMonthValue("12")
                 .verifyResultDisplayed();
 
+
+
         firstValue = calculatorPageSteps.getIncrementalValue();
     }
 
