@@ -44,21 +44,29 @@ package tbcTest;
 //        }
 
 
+import java.util.Scanner;
+
 public class LoginSimulation {
 
     public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
 
-        String username = "admin";
-        String password = "1234"; //String password = "12345"; second scenario
+        String username;
+        String password;
         int attempts = 3;
-
 
         int attemptNumber = 1;
 
         while (attempts > 0) {
+            System.out.println("enter username");
+            username = scanner.nextLine();
+
+            System.out.println("enter password");
+            password = scanner.nextLine();
 
             if (username.equals("admin") && password.equals("1234")) {
                 System.out.println("Login successful");
+                break;
             } else {
                 System.out.println("Attempt " + attemptNumber + ": Login failed");
                 attempts--;
