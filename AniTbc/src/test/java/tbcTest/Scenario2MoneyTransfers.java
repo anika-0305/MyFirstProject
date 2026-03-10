@@ -1,12 +1,13 @@
 package tbcTest;
 
 
+import baseTest.BaseTest;
 import ge.Tbc.steps.HomePageSteps;
 import ge.Tbc.steps.MoneyTransfersPageSteps;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 
-public class Scenario2MoneyTransfers extends baseTests.BaseTest {
+public class Scenario2MoneyTransfers extends BaseTest {
 
     private HomePageSteps homePageSteps;
     private MoneyTransfersPageSteps moneyTransfersPageSteps;

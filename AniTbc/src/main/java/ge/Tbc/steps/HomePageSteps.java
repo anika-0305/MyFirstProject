@@ -29,5 +29,10 @@ public class HomePageSteps extends HomePage {
         return this;
     }
 
+   public HomePageSteps clickOffersButton() {
+        offersButton.isVisible();
+        offersButton.click();
+        return this;
+    }
 }
 

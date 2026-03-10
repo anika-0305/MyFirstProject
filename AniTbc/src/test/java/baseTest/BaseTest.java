@@ -1,4 +1,4 @@
-package baseTests;
+package baseTest;
 
 import com.microsoft.playwright.*;
 import com.microsoft.playwright.options.WaitUntilState;
@@ -8,7 +8,6 @@ import org.testng.annotations.BeforeClass;
 import java.util.List;
 
 public class BaseTest {
-
     protected Playwright playwright;
     protected Browser browser;
     protected BrowserContext context;
