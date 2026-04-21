@@ -1,9 +1,9 @@
 package tbcTest;
 
 import baseTest.BaseTest;
-import ge.Tbc.steps.CalculatorPageSteps;
-import ge.Tbc.steps.HomePageSteps;
-import ge.Tbc.steps.LoanPageSteps;
+import ge.Tbc.steps.ui.CalculatorPageSteps;
+import ge.Tbc.steps.ui.HomePageSteps;
+import ge.Tbc.steps.ui.LoanPageSteps;
 import org.testng.Assert;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;

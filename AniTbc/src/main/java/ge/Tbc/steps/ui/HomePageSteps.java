@@ -1,4 +1,4 @@
-package ge.Tbc.steps;
+package ge.Tbc.steps.ui;
 
 import com.microsoft.playwright.Page;
 import ge.Tbc.pages.HomePage;

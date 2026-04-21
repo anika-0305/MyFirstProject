@@ -1,9 +1,8 @@
 package tbcTest;
 
 import baseTest.BaseTest;
-import com.microsoft.playwright.Browser;
-import ge.Tbc.steps.HomePageSteps;
-import ge.Tbc.steps.LoanPageSteps;
+import ge.Tbc.steps.ui.HomePageSteps;
+import ge.Tbc.steps.ui.LoanPageSteps;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 

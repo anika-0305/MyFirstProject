@@ -2,8 +2,8 @@ package tbcTest;
 
 
 import baseTest.BaseTest;
-import ge.Tbc.steps.HomePageSteps;
-import ge.Tbc.steps.MoneyTransfersPageSteps;
+import ge.Tbc.steps.ui.HomePageSteps;
+import ge.Tbc.steps.ui.MoneyTransfersPageSteps;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 

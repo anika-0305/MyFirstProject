@@ -1,9 +1,8 @@
-package ge.Tbc.steps;
+package ge.Tbc.steps.ui;
 
 import com.microsoft.playwright.Page;
 import ge.Tbc.pages.LoanPage;
 
-import static com.microsoft.playwright.assertions.PlaywrightAssertions.assertThat;
 
 
 public class LoanPageSteps extends LoanPage {
@@ -25,11 +24,5 @@ public class LoanPageSteps extends LoanPage {
         applyButton.click();
         return this;
     }
-
-//    public LoanPageSteps assert.....() {
-//        .....isVisible();
-//        assertThat(....).containsURL("tbccredit.ge");
-//        return this;
-//    }
 
 }

@@ -1,4 +1,4 @@
-package ge.Tbc.steps;
+package ge.Tbc.steps.ui;
 
 import com.microsoft.playwright.Page;
 import ge.Tbc.pages.MoneyTransfersPage;
@@ -57,4 +57,32 @@ public class MoneyTransfersPageSteps extends MoneyTransfersPage {
     }
 
 }
+
+
+//
+//public class BlogPageSteps {
+//    private final BlogPage blogPage;
+//    private List<String> uiMenuNames;
+//
+//    public BlogPageSteps(Page page) {
+//        this.blogPage = new BlogPage(page);
+//    }
+//
+//    public BlogPageSteps navigateToBlogPage() {
+//        blogPage.navigate();
+//        return this;
+//    }
+//
+//    public BlogPageSteps getMenuTabs(){
+//        blogPage.tabItems.first().waitFor();
+//        uiMenuNames = blogPage.tabItems.allInnerTexts();
+//        return this;
+//    }
+//
+//    public BlogPageSteps assertMenuNamesMatch(List<String> menuNames){
+//        uiMenuNames.remove(0);
+//        Assert.assertEquals(uiMenuNames, menuNames);
+//        return this;
+//    }
+//}
 

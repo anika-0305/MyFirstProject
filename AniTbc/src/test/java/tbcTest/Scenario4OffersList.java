@@ -2,8 +2,8 @@ package tbcTest;
 
 
 import baseTest.BaseTest;
-import ge.Tbc.steps.HomePageSteps;
-import ge.Tbc.steps.OffersPageSteps;
+import ge.Tbc.steps.ui.HomePageSteps;
+import ge.Tbc.steps.ui.OffersPageSteps;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 
